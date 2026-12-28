@@ -1,0 +1,31 @@
+# Local / reference only (never commit)
+frames/
+*.mp4
+ref-assets/
+ref-readme.md
+ref-github.json
+ref-projects.json
+resume_text.txt
+preview-dark.png
+preview-face.png
+merged.json
+out/
+__pycache__/
+*.pyc
+
+# Build helpers
+build_profile_with_photo.py
+make_preview.py
+verify_photo.py
+inspect_ref.py
+rebuild_from_reference.py
+generate_profile_assets.py
+generate_architecture_diagram.py
+check_remote.py
+IMG_3213*.png
+IMG_3213*.JPG
+
+# Legacy / removed sections
+projects.json
+projects/
+profile-3d-contrib/
